@@ -2,5 +2,6 @@ node_modules
 dist
 .env
 .env.local
-.firebase
 .DS_Store
+.firebase
+.vercel

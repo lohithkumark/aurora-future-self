@@ -1,73 +1,125 @@
-# React + TypeScript + Vite
+# 🌌 Aurora – Future Health Companion
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aurora is an AI-powered future health prediction platform that helps users visualize how their current lifestyle choices impact their future well-being.
 
-Currently, two official plugins are available:
+## ✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+### 🧠 AI Health Analysis
+- Personalized health score calculation
+- Stress, sleep, activity, and hydration analysis
+- Future health predictions
 
-## React Compiler
+### 👤 Future Self Preview
+- Dynamic future health projections
+- Biological age estimation
+- Lifestyle impact visualization
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### 📈 Future Timeline
+- Interactive health progression timeline
+- Milestone-based health forecasts
+- Long-term wellness insights
 
-## Expanding the ESLint configuration
+### 🎮 Future Simulator
+- What-if scenario simulation
+- Adjust sleep, stress, activity, and hydration
+- Instantly view projected outcomes
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+### 🤖 Aurora AI Companion
+- Personalized health assistant
+- Health recommendations
+- Voice-enabled interaction
+- Future wellness guidance
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+### 🔐 Authentication
+- Google Sign-In with Firebase Authentication
+- Secure user onboarding
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+---
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## 🛠️ Tech Stack
+
+### Frontend
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+
+### Backend Services
+- Firebase Authentication
+
+### Animations & UI
+- Framer Motion
+- Lucide React
+
+---
+
+## 📸 Screenshots
+
+### Dashboard
+Future Health Score with risk radar and insights.
+
+### Future Timeline
+Visual projection of future wellness milestones.
+
+### Future Simulator
+Interactive health scenario modeling.
+
+### Aurora AI
+Personalized future health assistant.
+
+---
+
+## 🚀 Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/YOUR_USERNAME/aurora-future-self.git
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+Navigate to project:
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+cd aurora-future-self
 ```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run locally:
+
+```bash
+npm run dev
+```
+
+---
+
+## 🔑 Environment Setup
+
+Create a `.env` file:
+
+```env
+VITE_FIREBASE_API_KEY=YOUR_KEY
+VITE_FIREBASE_AUTH_DOMAIN=YOUR_DOMAIN
+VITE_FIREBASE_PROJECT_ID=YOUR_PROJECT_ID
+VITE_FIREBASE_STORAGE_BUCKET=YOUR_BUCKET
+VITE_FIREBASE_MESSAGING_SENDER_ID=YOUR_ID
+VITE_FIREBASE_APP_ID=YOUR_APP_ID
+```
+
+---
+
+## 🎯 Vision
+
+Aurora aims to transform preventive healthcare by helping users understand the future consequences of today's lifestyle decisions through AI-powered prediction and visualization.
+
+---
+
+## 👨‍💻 Author
+
+Lohith Kumar
+
+Built for innovation, wellness, and the future.
